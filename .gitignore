@@ -1,0 +1,8 @@
+hf_models
+results/raw/
+*.log
+*.jsonl
+__pycache__/
+*.pyc
+
+results/prompt_eval/
